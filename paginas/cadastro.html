@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="shortcut icon" href="../imagens/Fausto (1).png" type="image/x-icon">
+
+    <link rel="stylesheet" href="../styles/cabeçalho.css">
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+    <div class="container">
+
+        <header class="cabeçalho">
+                <a href="../index.html" class="inicio"><img src="../imagens/Fausto.png" alt="Logo Fausto Carros"></a>
+                <section class="options">
+                    <a href="../index.html">Comprar</a>
+                    <a href="cadastro.html">Vender</a>
+
+                    <a href="login.html">Login</a>
+                </section>
+        </header>
+
+        <main class="conteudo">
+            <form class="login-cadastro">
+                <fieldset>
+                    <legend>Cadastrar</legend>
+                    <div id="cadastro">
+                        <div class="coluna-1">
+                            <p><label for="inUsername">Username*: <input type="text" id="inUsername" required></label></p>
+                            <p><label for="inEmail">Email*: <input type="email" id="inEmail" required></label></p>
+                            <p><label for="inSenha">Senha*: </label><input type="password" id="inSenha" required></p>
+                        </div>
+                        <div class="coluna-2">
+                            <p><label for="inTelefone">Telefone: <input type="text" id="inTelefone"></label></p>
+                            <p>
+                                Gênero:
+                                <select name="Sexo" id="inSexo">
+                                    <option value="Masculino">Masculino</option>
+                                    <option value="Feminino">Feminino</option>
+                                </select>
+                            </p>
+                            <p><label for="inIdade">Idade: </label><input type="number" id="inIdade"></p>
+                        </div>
+                    </div>
+                </fieldset>
+                <div class="bottom-form">
+                    <p><input type="submit" id="inEnviar"></p>
+                    <p><a href="login.html">Login</a></p>
+                </div>
+            </form>
+        </main>
+
+    </div>
+</body>
+</html>

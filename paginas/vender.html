@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vender</title>
+    <link rel="shortcut icon" href="../imagens/Fausto (1).png" type="image/x-icon">
+
+    <link rel="stylesheet" href="../styles/cabeçalho.css">
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="cabeçalho">
+                <a href="../index.html" class="inicio"><img src="../imagens/Fausto.png" alt="Logo Fausto Carros"></a>
+                <section class="options">
+                    <a href="../index.html">Comprar</a>
+                    <a href="#">Vender</a>
+                    <a href="login.html">Login</a>
+                </section>
+            </header>
+
+            <main class="conteudo">
+
+                <section>
+                    <form >
+                        <fieldset class="vender">
+                            <legend>Vender veículo</legend>
+                            <div id="coluna-1">
+                                <p><label for="InTipoo">Tipo de Veículo: </label><select name="TipoVeiculo" id="inTipo">
+                                    <option value="Carro">Carro</option>
+                                    <option value="Moto">Moto</option>
+                                </select></p>
+
+                                <p><label for="inFile">Imagens do Veículo: </label><input type="file" id="inFile"></p>
+
+                                <p><label for="inModelo">Modelo: </label><input type="text" id="inModelo"></p>
+
+                                <p><label for="inKm">Kilometragem(km): </label><input type="text" id="inKm"></p>
+
+                            </div>
+                            <div id="coluna-2">
+                                <p><label for="inMarca">Marca do veículo: </label><select name="Marca" id="inMarca">
+                                    <option value="FIAT">FIAT</option>
+                                    <option value="FORD">FORD</option>
+                                    <option value="BMW">BMW</option>
+                                    <option value="FERRARI">FERRARI</option>
+                                </select></p>
+
+                                <p><label for="">Ano do Veículo: </label><select name="" id="">
+                                    <option value="2025">2025</option>
+                                    <option value="2024">2024</option>
+                                    <option value="2023">2023</option>
+                                    <option value="2022">2022</option>
+                                    <option value="2021">2021</option>
+                                    <option value="2020">2020</option>
+                                    <option value="2019">2019</option>
+                                    <option value="2018">2018</option>
+                                    <option value="2017">2017</option>
+                                    <option value="2016">2016</option>
+                                    <option value="2015">2015</option>
+                                    <option value="2014">2014</option>
+                                    <option value="2013">2013</option>
+                                    <option value="2012">2012</option>
+                                    <option value="2011">2011</option>
+                                    <option value="2010">2010</option>
+                                    <option value="2009">2009</option>
+                                    <option value="2008">2008</option>
+                                    <option value="2007">2007</option>
+                                    <option value="2006">2006</option>
+                                    <option value="2005">2005</option>
+
+                                </select></p>
+                                
+                                <p><label for="inValor">Proposta de valor (R$): </label><input type="number" id="inValor"></p>
+
+                                <p><label for="inEntrada">Possui entrada? <br>se sim, qual o valor minímo: (R$)</label><input type="number" id="inEntrada"></p>
+                            </div>
+                        </fieldset>
+                        
+                        <div class="bottom-form">
+                        <p><button type="submit" id="inEnviar">Enviar Proposta</button></p>
+                        </div>
+                    </form>
+                </section>
+            </main>
+
+
+    </div>
+</body>
+</html>
